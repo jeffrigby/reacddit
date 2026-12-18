@@ -23,7 +23,7 @@
     "@types/koa-bodyparser": "^4.3.13",
     "axios": "^1.2.1",
     "chalk": "^6.0.0",
-    "dotenv-defaults": "^6.0.0",
+    "dotenv-defaults": "^7.0.0",
     "esbuild": "^0.28.0",
     "koa": "^3.0.0",
     "koa-bodyparser": "^4.4.1",
