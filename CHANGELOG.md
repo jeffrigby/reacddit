@@ -5,6 +5,17 @@ All notable changes to Reacddit will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.2] - 2026-12-18
+
+### Changed
+
+- Dependency updates, including dotenv-defaults 7 in the api (its dotenv moves to 18), `@inquirer/prompts` 10 for the setup scripts, vite 8.4, eslint 10.17, typescript-eslint 8.76, `@reduxjs/toolkit` 2.16, `@playwright/test` 1.66 and Powertools 2.37
+
+### Security
+
+- DOMPurify 3.5.1 clears the advisories against releases below 3.5.0
+- Build tooling moves to a cross-spawn release that clears a critical advisory
+
 ## [1.7.1] - 2026-10-26
 
 ### Changed
@@ -407,6 +418,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - PWA support with service worker
 - Responsive design for mobile/desktop
 
+[1.7.2]: https://github.com/jeffrigby/reacddit/compare/v1.7.1...v1.7.2
 [1.7.1]: https://github.com/jeffrigby/reacddit/compare/v1.7.0...v1.7.1
 [1.7.0]: https://github.com/jeffrigby/reacddit/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/jeffrigby/reacddit/compare/v1.5.0...v1.6.0
